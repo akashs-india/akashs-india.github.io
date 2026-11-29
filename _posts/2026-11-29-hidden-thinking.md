@@ -165,6 +165,15 @@ as input on every later turn:
 Turn 2's input is almost exactly turn 1's input plus turn 1's **full** output,
 thinking included.
 
+What about the readable summary, if you asked for one? It goes back in the request
+too (you must return the thinking block unchanged), so is it counted as input as
+well? I tested it with ten two-turn chats, five with each setting ([script](https://github.com/akashs-india/ai-engineering/tree/main/exercises/E01-chat-cli/steps/05c_summary_as_input.py)). In **all ten**,
+turn 2's input was exactly turn 1's input plus turn 1's full output plus 15 tokens
+for the new question, with or without a summary. The ~200-token summaries added
+nothing. The API uses the full thinking carried in the encrypted signature, and the
+summary is display-only. (One summary was even *longer* than the 159 thinking tokens
+it summarised, which shows again that what you see isn't what you pay for.)
+
 ### 6. You can't predict it per call
 
 Sixty *identical* requests in the experiment above produced anywhere from **156 to 400**
