@@ -290,3 +290,40 @@ code, pre { font-family: var(--mono); }
 .post-nav .next { text-align: right; }
 
 @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+
+/* ---------- figures: inline SVG diagrams and bar charts in posts ---------- */
+.prose figure { margin: 1.8em 0; }
+.prose .fig-sc { overflow-x: auto; }
+.prose figure svg { display: block; width: 100%; height: auto; }
+.prose .fig-sc svg { min-width: 560px; }
+.prose figcaption { font-size: .88rem; line-height: 1.6; color: var(--muted); margin-top: .7rem; }
+.prose svg text { fill: var(--text); font: 15px var(--sans); }
+.prose svg .b { fill: var(--text-hi); font-weight: 600; }
+.prose svg .m { fill: var(--muted); }
+.prose svg .on { fill: var(--bg); font-weight: 600; }
+.prose svg .od { fill: var(--text-hi); font-weight: 600; }
+.prose svg .sm { font-size: 11px; }
+.prose svg .tr { fill: var(--green); font-weight: 600; }
+.prose svg .tw { fill: var(--cyan); font-weight: 600; }
+.prose svg .r { fill: var(--green); }
+.prose svg .w { fill: var(--cyan); }
+.prose svg .u { fill: var(--line-2); }
+.prose svg .hl { stroke: var(--amber); stroke-width: 3; }
+.prose svg .bp { fill: var(--text-hi); }
+.prose svg .ax { stroke: var(--line-2); stroke-width: 1; }
+.prose svg .ln { stroke: var(--text-hi); stroke-width: 1.5; }
+.prose svg .gh { fill: none; stroke: var(--muted); stroke-dasharray: 4 3; stroke-width: 1.5; }
+.prose svg .br-r { fill: none; stroke: var(--green); stroke-width: 2; }
+.prose svg .br-m { fill: none; stroke: var(--muted); stroke-width: 2; }
+.prose .key { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; list-style: none; padding: 0; margin: .7rem 0 0; font-size: .82rem; color: var(--muted); }
+.prose .key li + li { margin-top: 0; }
+.prose .key i { display: inline-block; width: 11px; height: 11px; margin-right: .4rem; vertical-align: -1px; }
+.prose .bars .row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 6rem; gap: .75rem; align-items: center; margin: .55rem 0; font: .85rem var(--mono); }
+.prose .bars .track { display: flex; height: 22px; }
+.prose .bars .track span { display: block; height: 100%; }
+.prose .bars b { text-align: right; white-space: nowrap; font-weight: 500; color: var(--text-hi); }
+.prose .key .r, .prose .bars .r { background: var(--green); }
+.prose .key .w, .prose .bars .w { background: var(--cyan); }
+.prose .key .u, .prose .bars .u { background: var(--line-2); }
+.prose .key .o, .prose .bars .o { background: var(--amber); }
+@media (max-width: 560px) { .prose .bars .row { grid-template-columns: 6.5rem minmax(0, 1fr) 5.2rem; font-size: .75rem; } }
