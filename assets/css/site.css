@@ -308,6 +308,7 @@ code, pre { font-family: var(--mono); }
 .prose svg .r { fill: var(--green); }
 .prose svg .w { fill: var(--cyan); }
 .prose svg .u { fill: var(--line-2); }
+.prose svg .o { fill: var(--amber); }
 .prose svg .hl { stroke: var(--amber); stroke-width: 3; }
 .prose svg .bp { fill: var(--text-hi); }
 .prose svg .ax { stroke: var(--line-2); stroke-width: 1; }
